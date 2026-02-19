@@ -1,0 +1,7 @@
+{
+  "name": "Cuentos Mágicos con Emojis",
+  "description": "Una aplicación interactiva para crear cuentos cortos antes de dormir usando emojis, diseñada especialmente para niños pequeños.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
